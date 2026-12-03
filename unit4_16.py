@@ -1,0 +1,10 @@
+student = {   
+ "name": "Nikhil",
+    "age": 18, 
+   "course": "B.Tech"
+ }
+
+ student["age"] = 19
+ student["city"] = "Vijayawada" 
+
+print(student)
