@@ -1,0 +1,13 @@
+student = {"name": "sujith", "age": 18, "course": "B.Tech"}
+
+ print("Keys:", student.keys())
+ print("Values:", student.values())
+ print("Items:", student.items())
+ print("Name:", student.get("name"))
+
+ student.update({"age": 19})
+ print("Updated:", student)
+
+ removed = student.pop("course")
+ print("Removed:", removed)
+ print("Final dictionary:", student)
