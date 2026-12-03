@@ -1,0 +1,4 @@
+with open("output.txt", "w") as file:  
+  file.write("Hello, Python!")
+
+ print("Text written successfully.")
